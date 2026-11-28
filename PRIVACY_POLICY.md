@@ -37,7 +37,7 @@
 
 ## 政策更新与联系
 
-应用功能或数据处理方式发生变化时，本政策可能更新。隐私问题可通过 [GitHub Issues](https://github.com/jiangfuqiang/myShotImage/issues) 联系；请勿在公开 Issue 中附带敏感资料。
+应用功能或数据处理方式发生变化时，本政策可能更新。隐私问题可通过 [GitHub Issues](https://github.com/cookerjiang/myShotImage/issues) 联系；请勿在公开 Issue 中附带敏感资料。
 
 ---
 
@@ -78,7 +78,7 @@ You can delete saved screenshots, exports and local app data, and revoke permiss
 
 ## Updates and contact
 
-This policy may change as features or data practices change. For privacy questions, contact us through [GitHub Issues](https://github.com/jiangfuqiang/myShotImage/issues); do not include sensitive information in public issues.
+This policy may change as features or data practices change. For privacy questions, contact us through [GitHub Issues](https://github.com/cookerjiang/myShotImage/issues); do not include sensitive information in public issues.
 
 ---
 
@@ -119,7 +119,7 @@ Sie können gespeicherte Aufnahmen, Exporte und lokale App-Daten löschen und Be
 
 ## Aktualisierung und Kontakt
 
-Diese Erklärung kann bei Änderungen der Funktionen oder Datenverarbeitung aktualisiert werden. Datenschutzfragen können Sie über [GitHub Issues](https://github.com/jiangfuqiang/myShotImage/issues) stellen; veröffentlichen Sie dort keine sensiblen Daten.
+Diese Erklärung kann bei Änderungen der Funktionen oder Datenverarbeitung aktualisiert werden. Datenschutzfragen können Sie über [GitHub Issues](https://github.com/cookerjiang/myShotImage/issues) stellen; veröffentlichen Sie dort keine sensiblen Daten.
 
 ---
 
@@ -160,7 +160,7 @@ Vous pouvez supprimer les captures, exports et données locales et révoquer les
 
 ## Mises à jour et contact
 
-Cette politique peut être mise à jour lorsque les fonctions ou les traitements changent. Pour toute question de confidentialité, contactez-nous via [GitHub Issues](https://github.com/jiangfuqiang/myShotImage/issues), sans publier de données sensibles.
+Cette politique peut être mise à jour lorsque les fonctions ou les traitements changent. Pour toute question de confidentialité, contactez-nous via [GitHub Issues](https://github.com/cookerjiang/myShotImage/issues), sans publier de données sensibles.
 
 ---
 
@@ -201,4 +201,4 @@ App Store での購入や復元では、Apple の StoreKit と App Store が取�
 
 ## 更新とお問い合わせ
 
-機能やデータ処理方法の変更に伴い、本ポリシーを更新する場合があります。プライバシーに関するお問い合わせは [GitHub Issues](https://github.com/jiangfuqiang/myShotImage/issues) へお寄せください。公開 Issue に機密情報を含めないでください。
+機能やデータ処理方法の変更に伴い、本ポリシーを更新する場合があります。プライバシーに関するお問い合わせは [GitHub Issues](https://github.com/cookerjiang/myShotImage/issues) へお寄せください。公開 Issue に機密情報を含めないでください。

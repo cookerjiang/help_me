@@ -5,7 +5,7 @@
 
 ## 联系方式
 
-遇到问题或希望反馈建议，请访问 [GitHub Issues](https://github.com/jiangfuqiang/myShotImage/issues)。提交前请搜索已有问题。Issue 可能公开，请不要上传包含个人信息、业务机密、密码或密钥的截图、文档和日志。
+遇到问题或希望反馈建议，请访问 [GitHub Issues](https://github.com/cookerjiang/myShotImage/issues)。提交前请搜索已有问题。Issue 可能公开，请不要上传包含个人信息、业务机密、密码或密钥的截图、文档和日志。
 
 ## 常见问题
 
@@ -48,7 +48,7 @@ App Store 版本可在应用的购买界面尝试恢复购买，并确认使用�
 
 ## Contact
 
-For problems or suggestions, visit [GitHub Issues](https://github.com/jiangfuqiang/myShotImage/issues) and search existing issues first. Issues may be public; do not upload screenshots, documents or logs containing personal information, business secrets, passwords or keys.
+For problems or suggestions, visit [GitHub Issues](https://github.com/cookerjiang/myShotImage/issues) and search existing issues first. Issues may be public; do not upload screenshots, documents or logs containing personal information, business secrets, passwords or keys.
 
 ## Frequently asked questions
 
@@ -87,7 +87,7 @@ Include the app and macOS versions, Mac model, steps to reproduce, expected and 
 
 ## Kontakt
 
-Bei Problemen oder Vorschlägen besuchen Sie [GitHub Issues](https://github.com/jiangfuqiang/myShotImage/issues) und suchen Sie zunächst nach bestehenden Einträgen. Issues können öffentlich sein. Laden Sie keine Aufnahmen, Dokumente oder Protokolle mit persönlichen Daten, Geschäftsgeheimnissen, Passwörtern oder Schlüsseln hoch.
+Bei Problemen oder Vorschlägen besuchen Sie [GitHub Issues](https://github.com/cookerjiang/myShotImage/issues) und suchen Sie zunächst nach bestehenden Einträgen. Issues können öffentlich sein. Laden Sie keine Aufnahmen, Dokumente oder Protokolle mit persönlichen Daten, Geschäftsgeheimnissen, Passwörtern oder Schlüsseln hoch.
 
 ## Häufige Fragen
 
@@ -126,7 +126,7 @@ Nennen Sie App- und macOS-Version, Mac-Modell, Schritte zur Reproduktion, erwart
 
 ## Contact
 
-Pour signaler un problème ou faire une suggestion, consultez [GitHub Issues](https://github.com/jiangfuqiang/myShotImage/issues) et recherchez d'abord les demandes existantes. Les issues peuvent être publiques : ne téléversez pas de captures, documents ou journaux contenant des données personnelles, secrets professionnels, mots de passe ou clés.
+Pour signaler un problème ou faire une suggestion, consultez [GitHub Issues](https://github.com/cookerjiang/myShotImage/issues) et recherchez d'abord les demandes existantes. Les issues peuvent être publiques : ne téléversez pas de captures, documents ou journaux contenant des données personnelles, secrets professionnels, mots de passe ou clés.
 
 ## Questions fréquentes
 
@@ -165,7 +165,7 @@ Indiquez les versions de l'application et de macOS, le modèle de Mac, les étap
 
 ## お問い合わせ
 
-問題やご提案は [GitHub Issues](https://github.com/jiangfuqiang/myShotImage/issues) にお寄せください。送信前に既存の Issue を検索してください。Issue は公開される場合があります。個人情報、業務上の機密、パスワード、キーを含む画像、書類、ログはアップロードしないでください。
+問題やご提案は [GitHub Issues](https://github.com/cookerjiang/myShotImage/issues) にお寄せください。送信前に既存の Issue を検索してください。Issue は公開される場合があります。個人情報、業務上の機密、パスワード、キーを含む画像、書類、ログはアップロードしないでください。
 
 ## よくある質問
 
